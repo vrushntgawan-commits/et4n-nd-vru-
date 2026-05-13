@@ -1,0 +1,6 @@
+{
+  "name": "Discord Drop Bot",
+  "description": "A powerful Discord bot with automated drop voting, coin system, shop, and announcement capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
